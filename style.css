@@ -1,0 +1,20 @@
+.name {
+    color: rgb(181, 0, 169);
+    text-align: center;
+    font-size: 50px;
+
+}
+
+h2 {
+    color: rgb(140, 20, 126);
+
+}
+
+h3 {
+    text-align: center;
+    color: rgb(151, 36, 105);
+}
+
+body {
+    background-color: rgb(255, 213, 244);
+}
